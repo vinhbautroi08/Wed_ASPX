@@ -1,0 +1,512 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Study\\NAM3\\ASPX\\Project\\EduOnline\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{60FC3FE1-BB9E-44CF-B7E2-B3213DD657C7}|EduOnline\\EduOnline.csproj|c:\\study\\nam3\\aspx\\project\\eduonline\\eduonline\\pages\\login.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{60FC3FE1-BB9E-44CF-B7E2-B3213DD657C7}|EduOnline\\EduOnline.csproj|solutionrelative:eduonline\\pages\\login.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60FC3FE1-BB9E-44CF-B7E2-B3213DD657C7}|EduOnline\\EduOnline.csproj|C:\\Study\\NAM3\\ASPX\\Project\\EduOnline\\eduonline\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{60FC3FE1-BB9E-44CF-B7E2-B3213DD657C7}|EduOnline\\EduOnline.csproj|solutionrelative:eduonline\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60FC3FE1-BB9E-44CF-B7E2-B3213DD657C7}|EduOnline\\EduOnline.csproj|C:\\Study\\NAM3\\ASPX\\Project\\EduOnline\\eduonline\\pages\\home.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60FC3FE1-BB9E-44CF-B7E2-B3213DD657C7}|EduOnline\\EduOnline.csproj|solutionrelative:eduonline\\pages\\home.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60FC3FE1-BB9E-44CF-B7E2-B3213DD657C7}|EduOnline\\EduOnline.csproj|C:\\Study\\NAM3\\ASPX\\Project\\EduOnline\\eduonline\\adminmaster.master.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60FC3FE1-BB9E-44CF-B7E2-B3213DD657C7}|EduOnline\\EduOnline.csproj|solutionrelative:eduonline\\adminmaster.master.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60FC3FE1-BB9E-44CF-B7E2-B3213DD657C7}|EduOnline\\EduOnline.csproj|C:\\Study\\NAM3\\ASPX\\Project\\EduOnline\\eduonline\\student\\dashboard.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60FC3FE1-BB9E-44CF-B7E2-B3213DD657C7}|EduOnline\\EduOnline.csproj|solutionrelative:eduonline\\student\\dashboard.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60FC3FE1-BB9E-44CF-B7E2-B3213DD657C7}|EduOnline\\EduOnline.csproj|C:\\Study\\NAM3\\ASPX\\Project\\EduOnline\\eduonline\\student\\dashboard.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{60FC3FE1-BB9E-44CF-B7E2-B3213DD657C7}|EduOnline\\EduOnline.csproj|solutionrelative:eduonline\\student\\dashboard.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60FC3FE1-BB9E-44CF-B7E2-B3213DD657C7}|EduOnline\\EduOnline.csproj|C:\\Study\\NAM3\\ASPX\\Project\\EduOnline\\eduonline\\admin\\dashboard.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60FC3FE1-BB9E-44CF-B7E2-B3213DD657C7}|EduOnline\\EduOnline.csproj|solutionrelative:eduonline\\admin\\dashboard.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60FC3FE1-BB9E-44CF-B7E2-B3213DD657C7}|EduOnline\\EduOnline.csproj|C:\\Study\\NAM3\\ASPX\\Project\\EduOnline\\eduonline\\admin\\dashboard.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{60FC3FE1-BB9E-44CF-B7E2-B3213DD657C7}|EduOnline\\EduOnline.csproj|solutionrelative:eduonline\\admin\\dashboard.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60FC3FE1-BB9E-44CF-B7E2-B3213DD657C7}|EduOnline\\EduOnline.csproj|C:\\Study\\NAM3\\ASPX\\Project\\EduOnline\\eduonline\\instructor\\dashboard.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60FC3FE1-BB9E-44CF-B7E2-B3213DD657C7}|EduOnline\\EduOnline.csproj|solutionrelative:eduonline\\instructor\\dashboard.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60FC3FE1-BB9E-44CF-B7E2-B3213DD657C7}|EduOnline\\EduOnline.csproj|C:\\Study\\NAM3\\ASPX\\Project\\EduOnline\\eduonline\\instructor\\dashboard.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{60FC3FE1-BB9E-44CF-B7E2-B3213DD657C7}|EduOnline\\EduOnline.csproj|solutionrelative:eduonline\\instructor\\dashboard.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60FC3FE1-BB9E-44CF-B7E2-B3213DD657C7}|EduOnline\\EduOnline.csproj|C:\\Study\\NAM3\\ASPX\\Project\\EduOnline\\eduonline\\pages\\profile.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60FC3FE1-BB9E-44CF-B7E2-B3213DD657C7}|EduOnline\\EduOnline.csproj|solutionrelative:eduonline\\pages\\profile.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60FC3FE1-BB9E-44CF-B7E2-B3213DD657C7}|EduOnline\\EduOnline.csproj|C:\\Study\\NAM3\\ASPX\\Project\\EduOnline\\eduonline\\pages\\profile.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{60FC3FE1-BB9E-44CF-B7E2-B3213DD657C7}|EduOnline\\EduOnline.csproj|solutionrelative:eduonline\\pages\\profile.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60FC3FE1-BB9E-44CF-B7E2-B3213DD657C7}|EduOnline\\EduOnline.csproj|C:\\Study\\NAM3\\ASPX\\Project\\EduOnline\\eduonline\\pages\\accessdenied.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{60FC3FE1-BB9E-44CF-B7E2-B3213DD657C7}|EduOnline\\EduOnline.csproj|solutionrelative:eduonline\\pages\\accessdenied.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60FC3FE1-BB9E-44CF-B7E2-B3213DD657C7}|EduOnline\\EduOnline.csproj|C:\\Study\\NAM3\\ASPX\\Project\\EduOnline\\eduonline\\pages\\logout.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60FC3FE1-BB9E-44CF-B7E2-B3213DD657C7}|EduOnline\\EduOnline.csproj|solutionrelative:eduonline\\pages\\logout.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60FC3FE1-BB9E-44CF-B7E2-B3213DD657C7}|EduOnline\\EduOnline.csproj|C:\\Study\\NAM3\\ASPX\\Project\\EduOnline\\eduonline\\pages\\logout.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{60FC3FE1-BB9E-44CF-B7E2-B3213DD657C7}|EduOnline\\EduOnline.csproj|solutionrelative:eduonline\\pages\\logout.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60FC3FE1-BB9E-44CF-B7E2-B3213DD657C7}|EduOnline\\EduOnline.csproj|C:\\Study\\NAM3\\ASPX\\Project\\EduOnline\\eduonline\\pages\\register.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60FC3FE1-BB9E-44CF-B7E2-B3213DD657C7}|EduOnline\\EduOnline.csproj|solutionrelative:eduonline\\pages\\register.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60FC3FE1-BB9E-44CF-B7E2-B3213DD657C7}|EduOnline\\EduOnline.csproj|C:\\Study\\NAM3\\ASPX\\Project\\EduOnline\\eduonline\\pages\\register.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{60FC3FE1-BB9E-44CF-B7E2-B3213DD657C7}|EduOnline\\EduOnline.csproj|solutionrelative:eduonline\\pages\\register.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60FC3FE1-BB9E-44CF-B7E2-B3213DD657C7}|EduOnline\\EduOnline.csproj|C:\\Study\\NAM3\\ASPX\\Project\\EduOnline\\eduonline\\pages\\login.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60FC3FE1-BB9E-44CF-B7E2-B3213DD657C7}|EduOnline\\EduOnline.csproj|solutionrelative:eduonline\\pages\\login.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60FC3FE1-BB9E-44CF-B7E2-B3213DD657C7}|EduOnline\\EduOnline.csproj|C:\\Study\\NAM3\\ASPX\\Project\\EduOnline\\eduonline\\bll\\userbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60FC3FE1-BB9E-44CF-B7E2-B3213DD657C7}|EduOnline\\EduOnline.csproj|solutionrelative:eduonline\\bll\\userbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60FC3FE1-BB9E-44CF-B7E2-B3213DD657C7}|EduOnline\\EduOnline.csproj|C:\\Study\\NAM3\\ASPX\\Project\\EduOnline\\eduonline\\dal\\userdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60FC3FE1-BB9E-44CF-B7E2-B3213DD657C7}|EduOnline\\EduOnline.csproj|solutionrelative:eduonline\\dal\\userdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60FC3FE1-BB9E-44CF-B7E2-B3213DD657C7}|EduOnline\\EduOnline.csproj|C:\\Study\\NAM3\\ASPX\\Project\\EduOnline\\eduonline\\helpers\\securepages.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60FC3FE1-BB9E-44CF-B7E2-B3213DD657C7}|EduOnline\\EduOnline.csproj|solutionrelative:eduonline\\helpers\\securepages.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60FC3FE1-BB9E-44CF-B7E2-B3213DD657C7}|EduOnline\\EduOnline.csproj|C:\\Study\\NAM3\\ASPX\\Project\\EduOnline\\eduonline\\helpers\\authhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60FC3FE1-BB9E-44CF-B7E2-B3213DD657C7}|EduOnline\\EduOnline.csproj|solutionrelative:eduonline\\helpers\\authhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60FC3FE1-BB9E-44CF-B7E2-B3213DD657C7}|EduOnline\\EduOnline.csproj|C:\\Study\\NAM3\\ASPX\\Project\\EduOnline\\eduonline\\helpers\\passwordhasher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60FC3FE1-BB9E-44CF-B7E2-B3213DD657C7}|EduOnline\\EduOnline.csproj|solutionrelative:eduonline\\helpers\\passwordhasher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60FC3FE1-BB9E-44CF-B7E2-B3213DD657C7}|EduOnline\\EduOnline.csproj|C:\\Study\\NAM3\\ASPX\\Project\\EduOnline\\eduonline\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60FC3FE1-BB9E-44CF-B7E2-B3213DD657C7}|EduOnline\\EduOnline.csproj|solutionrelative:eduonline\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60FC3FE1-BB9E-44CF-B7E2-B3213DD657C7}|EduOnline\\EduOnline.csproj|C:\\Study\\NAM3\\ASPX\\Project\\EduOnline\\eduonline\\models\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60FC3FE1-BB9E-44CF-B7E2-B3213DD657C7}|EduOnline\\EduOnline.csproj|solutionrelative:eduonline\\models\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60FC3FE1-BB9E-44CF-B7E2-B3213DD657C7}|EduOnline\\EduOnline.csproj|C:\\Study\\NAM3\\ASPX\\Project\\EduOnline\\eduonline\\content\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{60FC3FE1-BB9E-44CF-B7E2-B3213DD657C7}|EduOnline\\EduOnline.csproj|solutionrelative:eduonline\\content\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60FC3FE1-BB9E-44CF-B7E2-B3213DD657C7}|EduOnline\\EduOnline.csproj|C:\\Study\\NAM3\\ASPX\\Project\\EduOnline\\eduonline\\pages\\testconnection.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60FC3FE1-BB9E-44CF-B7E2-B3213DD657C7}|EduOnline\\EduOnline.csproj|solutionrelative:eduonline\\pages\\testconnection.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60FC3FE1-BB9E-44CF-B7E2-B3213DD657C7}|EduOnline\\EduOnline.csproj|C:\\Study\\NAM3\\ASPX\\Project\\EduOnline\\eduonline\\pages\\testconnection.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{60FC3FE1-BB9E-44CF-B7E2-B3213DD657C7}|EduOnline\\EduOnline.csproj|solutionrelative:eduonline\\pages\\testconnection.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60FC3FE1-BB9E-44CF-B7E2-B3213DD657C7}|EduOnline\\EduOnline.csproj|C:\\Study\\NAM3\\ASPX\\Project\\EduOnline\\eduonline\\dal\\dbconnection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60FC3FE1-BB9E-44CF-B7E2-B3213DD657C7}|EduOnline\\EduOnline.csproj|solutionrelative:eduonline\\dal\\dbconnection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 543,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AdminMaster.master.cs",
+              "DocumentMoniker": "C:\\Study\\NAM3\\ASPX\\Project\\EduOnline\\EduOnline\\AdminMaster.master.cs",
+              "RelativeDocumentMoniker": "EduOnline\\AdminMaster.master.cs",
+              "ToolTip": "C:\\Study\\NAM3\\ASPX\\Project\\EduOnline\\EduOnline\\AdminMaster.master.cs",
+              "RelativeToolTip": "EduOnline\\AdminMaster.master.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T17:45:29.367Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Dashboard.aspx.cs",
+              "DocumentMoniker": "C:\\Study\\NAM3\\ASPX\\Project\\EduOnline\\EduOnline\\Admin\\Dashboard.aspx.cs",
+              "RelativeDocumentMoniker": "EduOnline\\Admin\\Dashboard.aspx.cs",
+              "ToolTip": "C:\\Study\\NAM3\\ASPX\\Project\\EduOnline\\EduOnline\\Admin\\Dashboard.aspx.cs",
+              "RelativeToolTip": "EduOnline\\Admin\\Dashboard.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T17:01:39.956Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Dashboard.aspx.cs",
+              "DocumentMoniker": "C:\\Study\\NAM3\\ASPX\\Project\\EduOnline\\EduOnline\\Instructor\\Dashboard.aspx.cs",
+              "RelativeDocumentMoniker": "EduOnline\\Instructor\\Dashboard.aspx.cs",
+              "ToolTip": "C:\\Study\\NAM3\\ASPX\\Project\\EduOnline\\EduOnline\\Instructor\\Dashboard.aspx.cs",
+              "RelativeToolTip": "EduOnline\\Instructor\\Dashboard.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T16:59:21.797Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Web.config",
+              "DocumentMoniker": "C:\\Study\\NAM3\\ASPX\\Project\\EduOnline\\EduOnline\\Web.config",
+              "RelativeDocumentMoniker": "EduOnline\\Web.config",
+              "ToolTip": "C:\\Study\\NAM3\\ASPX\\Project\\EduOnline\\EduOnline\\Web.config",
+              "RelativeToolTip": "EduOnline\\Web.config",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABsAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-11-22T16:39:10.663Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Login.aspx",
+              "DocumentMoniker": "C:\\Study\\NAM3\\ASPX\\Project\\EduOnline\\EduOnline\\Pages\\Login.aspx",
+              "RelativeDocumentMoniker": "EduOnline\\Pages\\Login.aspx",
+              "ToolTip": "C:\\Study\\NAM3\\ASPX\\Project\\EduOnline\\EduOnline\\Pages\\Login.aspx",
+              "RelativeToolTip": "EduOnline\\Pages\\Login.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-11-22T16:50:22.784Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Home.aspx.designer.cs",
+              "DocumentMoniker": "C:\\Study\\NAM3\\ASPX\\Project\\EduOnline\\EduOnline\\Pages\\Home.aspx.designer.cs",
+              "RelativeDocumentMoniker": "EduOnline\\Pages\\Home.aspx.designer.cs",
+              "ToolTip": "C:\\Study\\NAM3\\ASPX\\Project\\EduOnline\\EduOnline\\Pages\\Home.aspx.designer.cs",
+              "RelativeToolTip": "EduOnline\\Pages\\Home.aspx.designer.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T17:45:41.204Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Dashboard.aspx",
+              "DocumentMoniker": "C:\\Study\\NAM3\\ASPX\\Project\\EduOnline\\EduOnline\\Admin\\Dashboard.aspx",
+              "RelativeDocumentMoniker": "EduOnline\\Admin\\Dashboard.aspx",
+              "ToolTip": "C:\\Study\\NAM3\\ASPX\\Project\\EduOnline\\EduOnline\\Admin\\Dashboard.aspx",
+              "RelativeToolTip": "EduOnline\\Admin\\Dashboard.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-11-22T16:55:45.594Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Dashboard.aspx.cs",
+              "DocumentMoniker": "C:\\Study\\NAM3\\ASPX\\Project\\EduOnline\\EduOnline\\Student\\Dashboard.aspx.cs",
+              "RelativeDocumentMoniker": "EduOnline\\Student\\Dashboard.aspx.cs",
+              "ToolTip": "C:\\Study\\NAM3\\ASPX\\Project\\EduOnline\\EduOnline\\Student\\Dashboard.aspx.cs",
+              "RelativeToolTip": "EduOnline\\Student\\Dashboard.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T16:55:05.64Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Dashboard.aspx",
+              "DocumentMoniker": "C:\\Study\\NAM3\\ASPX\\Project\\EduOnline\\EduOnline\\Student\\Dashboard.aspx",
+              "RelativeDocumentMoniker": "EduOnline\\Student\\Dashboard.aspx",
+              "ToolTip": "C:\\Study\\NAM3\\ASPX\\Project\\EduOnline\\EduOnline\\Student\\Dashboard.aspx",
+              "RelativeToolTip": "EduOnline\\Student\\Dashboard.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-11-22T16:54:49.952Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Dashboard.aspx",
+              "DocumentMoniker": "C:\\Study\\NAM3\\ASPX\\Project\\EduOnline\\EduOnline\\Instructor\\Dashboard.aspx",
+              "RelativeDocumentMoniker": "EduOnline\\Instructor\\Dashboard.aspx",
+              "ToolTip": "C:\\Study\\NAM3\\ASPX\\Project\\EduOnline\\EduOnline\\Instructor\\Dashboard.aspx",
+              "RelativeToolTip": "EduOnline\\Instructor\\Dashboard.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-11-22T16:55:56.399Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Profile.aspx.cs",
+              "DocumentMoniker": "C:\\Study\\NAM3\\ASPX\\Project\\EduOnline\\EduOnline\\Pages\\Profile.aspx.cs",
+              "RelativeDocumentMoniker": "EduOnline\\Pages\\Profile.aspx.cs",
+              "ToolTip": "C:\\Study\\NAM3\\ASPX\\Project\\EduOnline\\EduOnline\\Pages\\Profile.aspx.cs",
+              "RelativeToolTip": "EduOnline\\Pages\\Profile.aspx.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAADwv0kAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T16:54:06.178Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Profile.aspx",
+              "DocumentMoniker": "C:\\Study\\NAM3\\ASPX\\Project\\EduOnline\\EduOnline\\Pages\\Profile.aspx",
+              "RelativeDocumentMoniker": "EduOnline\\Pages\\Profile.aspx",
+              "ToolTip": "C:\\Study\\NAM3\\ASPX\\Project\\EduOnline\\EduOnline\\Pages\\Profile.aspx",
+              "RelativeToolTip": "EduOnline\\Pages\\Profile.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-11-22T16:53:51.422Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AccessDenied.aspx",
+              "DocumentMoniker": "C:\\Study\\NAM3\\ASPX\\Project\\EduOnline\\EduOnline\\Pages\\AccessDenied.aspx",
+              "RelativeDocumentMoniker": "EduOnline\\Pages\\AccessDenied.aspx",
+              "ToolTip": "C:\\Study\\NAM3\\ASPX\\Project\\EduOnline\\EduOnline\\Pages\\AccessDenied.aspx",
+              "RelativeToolTip": "EduOnline\\Pages\\AccessDenied.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-11-22T16:53:01.268Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Logout.aspx.cs",
+              "DocumentMoniker": "C:\\Study\\NAM3\\ASPX\\Project\\EduOnline\\EduOnline\\Pages\\Logout.aspx.cs",
+              "RelativeDocumentMoniker": "EduOnline\\Pages\\Logout.aspx.cs",
+              "ToolTip": "C:\\Study\\NAM3\\ASPX\\Project\\EduOnline\\EduOnline\\Pages\\Logout.aspx.cs",
+              "RelativeToolTip": "EduOnline\\Pages\\Logout.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T16:52:34.556Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Logout.aspx",
+              "DocumentMoniker": "C:\\Study\\NAM3\\ASPX\\Project\\EduOnline\\EduOnline\\Pages\\Logout.aspx",
+              "RelativeDocumentMoniker": "EduOnline\\Pages\\Logout.aspx",
+              "ToolTip": "C:\\Study\\NAM3\\ASPX\\Project\\EduOnline\\EduOnline\\Pages\\Logout.aspx",
+              "RelativeToolTip": "EduOnline\\Pages\\Logout.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-11-22T16:52:18.507Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Register.aspx.cs",
+              "DocumentMoniker": "C:\\Study\\NAM3\\ASPX\\Project\\EduOnline\\EduOnline\\Pages\\Register.aspx.cs",
+              "RelativeDocumentMoniker": "EduOnline\\Pages\\Register.aspx.cs",
+              "ToolTip": "C:\\Study\\NAM3\\ASPX\\Project\\EduOnline\\EduOnline\\Pages\\Register.aspx.cs",
+              "RelativeToolTip": "EduOnline\\Pages\\Register.aspx.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAADwvyMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T16:51:41.105Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Register.aspx",
+              "DocumentMoniker": "C:\\Study\\NAM3\\ASPX\\Project\\EduOnline\\EduOnline\\Pages\\Register.aspx",
+              "RelativeDocumentMoniker": "EduOnline\\Pages\\Register.aspx",
+              "ToolTip": "C:\\Study\\NAM3\\ASPX\\Project\\EduOnline\\EduOnline\\Pages\\Register.aspx",
+              "RelativeToolTip": "EduOnline\\Pages\\Register.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-11-22T16:51:06.973Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Login.aspx.cs",
+              "DocumentMoniker": "C:\\Study\\NAM3\\ASPX\\Project\\EduOnline\\EduOnline\\Pages\\Login.aspx.cs",
+              "RelativeDocumentMoniker": "EduOnline\\Pages\\Login.aspx.cs",
+              "ToolTip": "C:\\Study\\NAM3\\ASPX\\Project\\EduOnline\\EduOnline\\Pages\\Login.aspx.cs",
+              "RelativeToolTip": "EduOnline\\Pages\\Login.aspx.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAwwEIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T16:50:40Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "UserBLL.cs",
+              "DocumentMoniker": "C:\\Study\\NAM3\\ASPX\\Project\\EduOnline\\EduOnline\\BLL\\UserBLL.cs",
+              "RelativeDocumentMoniker": "EduOnline\\BLL\\UserBLL.cs",
+              "ToolTip": "C:\\Study\\NAM3\\ASPX\\Project\\EduOnline\\EduOnline\\BLL\\UserBLL.cs",
+              "RelativeToolTip": "EduOnline\\BLL\\UserBLL.cs",
+              "ViewState": "AgIAAOcAAAAAAAAAAADwv/8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T16:49:40.849Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "UserDAL.cs",
+              "DocumentMoniker": "C:\\Study\\NAM3\\ASPX\\Project\\EduOnline\\EduOnline\\DAL\\UserDAL.cs",
+              "RelativeDocumentMoniker": "EduOnline\\DAL\\UserDAL.cs",
+              "ToolTip": "C:\\Study\\NAM3\\ASPX\\Project\\EduOnline\\EduOnline\\DAL\\UserDAL.cs",
+              "RelativeToolTip": "EduOnline\\DAL\\UserDAL.cs",
+              "ViewState": "AgIAAHEAAAAAAAAAAADwv4kAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T16:49:16.1Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "SecurePages.cs",
+              "DocumentMoniker": "C:\\Study\\NAM3\\ASPX\\Project\\EduOnline\\EduOnline\\Helpers\\SecurePages.cs",
+              "RelativeDocumentMoniker": "EduOnline\\Helpers\\SecurePages.cs",
+              "ToolTip": "C:\\Study\\NAM3\\ASPX\\Project\\EduOnline\\EduOnline\\Helpers\\SecurePages.cs",
+              "RelativeToolTip": "EduOnline\\Helpers\\SecurePages.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAE4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T16:48:47.15Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "AuthHelper.cs",
+              "DocumentMoniker": "C:\\Study\\NAM3\\ASPX\\Project\\EduOnline\\EduOnline\\Helpers\\AuthHelper.cs",
+              "RelativeDocumentMoniker": "EduOnline\\Helpers\\AuthHelper.cs",
+              "ToolTip": "C:\\Study\\NAM3\\ASPX\\Project\\EduOnline\\EduOnline\\Helpers\\AuthHelper.cs",
+              "RelativeToolTip": "EduOnline\\Helpers\\AuthHelper.cs",
+              "ViewState": "AgIAAFgAAAAAAAAAAADwv3AAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T16:48:03.694Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "PasswordHasher.cs",
+              "DocumentMoniker": "C:\\Study\\NAM3\\ASPX\\Project\\EduOnline\\EduOnline\\Helpers\\PasswordHasher.cs",
+              "RelativeDocumentMoniker": "EduOnline\\Helpers\\PasswordHasher.cs",
+              "ToolTip": "C:\\Study\\NAM3\\ASPX\\Project\\EduOnline\\EduOnline\\Helpers\\PasswordHasher.cs",
+              "RelativeToolTip": "EduOnline\\Helpers\\PasswordHasher.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAgwEwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T16:47:24.49Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Study\\NAM3\\ASPX\\Project\\EduOnline\\EduOnline\\Models\\User.cs",
+              "RelativeDocumentMoniker": "EduOnline\\Models\\User.cs",
+              "ToolTip": "C:\\Study\\NAM3\\ASPX\\Project\\EduOnline\\EduOnline\\Models\\User.cs",
+              "RelativeToolTip": "EduOnline\\Models\\User.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAYwBIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T16:47:00.167Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Role.cs",
+              "DocumentMoniker": "C:\\Study\\NAM3\\ASPX\\Project\\EduOnline\\EduOnline\\Models\\Role.cs",
+              "RelativeDocumentMoniker": "EduOnline\\Models\\Role.cs",
+              "ToolTip": "C:\\Study\\NAM3\\ASPX\\Project\\EduOnline\\EduOnline\\Models\\Role.cs",
+              "RelativeToolTip": "EduOnline\\Models\\Role.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T16:46:37.319Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Study\\NAM3\\ASPX\\Project\\EduOnline\\EduOnline\\Content\\css\\site.css",
+              "RelativeDocumentMoniker": "EduOnline\\Content\\css\\site.css",
+              "ToolTip": "C:\\Study\\NAM3\\ASPX\\Project\\EduOnline\\EduOnline\\Content\\css\\site.css",
+              "RelativeToolTip": "EduOnline\\Content\\css\\site.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-11-22T16:46:09.453Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "TestConnection.aspx.cs",
+              "DocumentMoniker": "C:\\Study\\NAM3\\ASPX\\Project\\EduOnline\\EduOnline\\Pages\\TestConnection.aspx.cs",
+              "RelativeDocumentMoniker": "EduOnline\\Pages\\TestConnection.aspx.cs",
+              "ToolTip": "C:\\Study\\NAM3\\ASPX\\Project\\EduOnline\\EduOnline\\Pages\\TestConnection.aspx.cs",
+              "RelativeToolTip": "EduOnline\\Pages\\TestConnection.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T16:43:39.408Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "TestConnection.aspx",
+              "DocumentMoniker": "C:\\Study\\NAM3\\ASPX\\Project\\EduOnline\\EduOnline\\Pages\\TestConnection.aspx",
+              "RelativeDocumentMoniker": "EduOnline\\Pages\\TestConnection.aspx",
+              "ToolTip": "C:\\Study\\NAM3\\ASPX\\Project\\EduOnline\\EduOnline\\Pages\\TestConnection.aspx",
+              "RelativeToolTip": "EduOnline\\Pages\\TestConnection.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-11-22T16:43:08.793Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "DBConnection.cs",
+              "DocumentMoniker": "C:\\Study\\NAM3\\ASPX\\Project\\EduOnline\\EduOnline\\DAL\\DBConnection.cs",
+              "RelativeDocumentMoniker": "EduOnline\\DAL\\DBConnection.cs",
+              "ToolTip": "C:\\Study\\NAM3\\ASPX\\Project\\EduOnline\\EduOnline\\DAL\\DBConnection.cs",
+              "RelativeToolTip": "EduOnline\\DAL\\DBConnection.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T16:42:11.848Z"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 138,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{004be353-6879-467c-9d1e-9ac23cdf6d49}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

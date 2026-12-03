@@ -1,0 +1,68 @@
+/* File: Content/css/auth.css - giao diện trang Đăng nhập / Đăng ký (nền xanh đậm + thẻ trắng nghiêng) */
+.auth-page { min-height: 100vh; background: #1B3A5F; color: #fff; }
+.auth-layout {
+    max-width: 1180px; margin: 0 auto; padding: 40px 24px; min-height: 100vh;
+    display: grid; grid-template-columns: 1.1fr .9fr; gap: 56px; align-items: center;
+}
+
+/* ----- Bên trái: giới thiệu ----- */
+.auth-brand { color: #fff; font-weight: 800; font-size: 1.5rem; letter-spacing: -.5px; text-decoration: none; }
+.auth-brand:hover { color: #5EEAD4; }
+.auth-hero h1 { font-size: clamp(2rem, 4.2vw, 3.3rem); font-weight: 800; line-height: 1.25; margin: 32px 0 0; }
+.auth-hero .hl { position: relative; color: #5EEAD4; white-space: nowrap; }
+.auth-hero .hl::after {
+    content: ""; position: absolute; left: 4%; right: 0; bottom: -8px; height: 4px;
+    border-radius: 4px; background: #5EEAD4; opacity: .85;
+}
+.auth-points { list-style: none; padding: 0; margin: 48px 0 0; display: flex; flex-direction: column; gap: 12px; align-items: flex-start; }
+.auth-points li {
+    background: #13294A; border-radius: 4px; padding: 14px 24px; font-size: 1.05rem;
+    display: flex; align-items: center; gap: 16px;
+}
+.auth-points li::before { content: "+"; color: #CBD5E1; font-size: 1.3rem; line-height: 1; }
+
+/* ----- Bên phải: thẻ đăng nhập ----- */
+.auth-card-wrap { position: relative; width: 100%; max-width: 480px; margin-left: auto; }
+.auth-card-wrap::before {            /* thẻ xanh nghiêng phía sau */
+    content: ""; position: absolute; inset: 0; z-index: 0; background: #4F6EF2;
+    border-radius: 40px; transform: translate(26px, 8px) rotate(5deg);
+}
+.auth-card {
+    position: relative; z-index: 1; background: #fff; color: #1E293B;
+    border-radius: 40px; padding: 48px 40px 36px; box-shadow: 0 24px 60px rgba(0,0,0,.25);
+}
+.auth-card h2 { font-size: 1.3rem; font-weight: 700; line-height: 1.45; margin: 0 0 28px; }
+
+.auth-field { position: relative; margin-bottom: 18px; }
+.auth-input {
+    display: block; width: 100%; height: 50px; padding: 0 16px; font-size: 1rem; color: #1E293B;
+    background: #fff; border: 1px solid #D9DEE7; border-radius: 6px; transition: border-color .15s, box-shadow .15s;
+}
+.auth-input::placeholder { color: #94A3B8; }
+.auth-input:focus { outline: none; border-color: #4F6EF2; box-shadow: 0 0 0 3px rgba(79,110,242,.18); }
+.auth-field .toggle-eye {
+    position: absolute; right: 8px; top: 7px; width: 36px; height: 36px; border: 0; background: transparent;
+    color: #64748B; cursor: pointer; border-radius: 6px; display: flex; align-items: center; justify-content: center;
+}
+.auth-field .toggle-eye:hover { color: #4F6EF2; background: #F1F5F9; }
+.auth-error { display: block; margin-top: 4px; font-size: .85rem; color: #DC2626; }
+
+.auth-btn {
+    display: block; width: 100%; height: 48px; border: 0; border-radius: 6px; background: #4F6EF2;
+    color: #fff; font-size: 1.05rem; font-weight: 600; cursor: pointer; margin-top: 8px; transition: background .15s;
+}
+.auth-btn:hover { background: #3D5BDB; }
+.auth-foot { text-align: center; margin: 28px 0 0; padding-top: 22px; border-top: 1px solid #E5E7EB; font-size: .95rem; color: #475569; }
+.auth-foot a { color: #4F6EF2; font-weight: 600; text-decoration: none; }
+.auth-foot a:hover { text-decoration: underline; }
+.auth-card .alert { font-size: .92rem; padding: 10px 14px; margin-bottom: 18px; }
+
+/* ----- Màn hình nhỏ: chỉ hiện thẻ đăng nhập ----- */
+@media (max-width: 991px) {
+    .auth-layout { grid-template-columns: 1fr; gap: 28px; padding: 28px 20px; }
+    .auth-points { display: none; }
+    .auth-hero h1 { font-size: 1.9rem; margin-top: 18px; }
+    .auth-card-wrap { margin: 0 auto; }
+    .auth-card-wrap::before { transform: translate(14px, 6px) rotate(3deg); }
+    .auth-card { padding: 36px 24px 28px; border-radius: 32px; }
+}
